@@ -1,6 +1,6 @@
 # docs-br
 
-[![test](https://github.com/dhipolito9-source/docs-br/actions/workflows/test.yml/badge.svg)](https://github.com/dhipolito9-source/docs-br/actions/workflows/test.yml)
+[![test](https://github.com/dhipolito9-source/docs-br/actions/workflows/test.yml/badge.svg)](https://github.com/danielh/docs-br/actions/workflows/test.yml)
 
 Valida e formata CPF e CNPJ, inclusive o CNPJ alfanumérico. Sem dependências.
 
