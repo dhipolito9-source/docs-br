@@ -3,9 +3,36 @@
   "version": "0.1.0",
   "description": "Valida e formata CPF e CNPJ (inclusive alfanumérico), sem dependências",
   "type": "module",
-  "exports": { ".": { "types": "./src/index.d.ts", "default": "./src/index.js" } },
-  "files": ["src"],
-  "scripts": { "test": "node --test" },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
   "license": "MIT",
-  "keywords": ["cpf", "cnpj", "cnpj-alfanumerico", "brasil", "validação"]
+  "keywords": [
+    "cpf",
+    "cnpj",
+    "cnpj-alfanumerico",
+    "brasil",
+    "validação"
+  ],
+  "author": "dhipolito9-source",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dhipolito9-source/docs-br.git"
+  },
+  "homepage": "https://github.com/dhipolito9-source/docs-br#readme",
+  "bugs": {
+    "url": "https://github.com/dhipolito9-source/docs-br/issues"
+  }
 }
