@@ -1,0 +1,11 @@
+{
+  "name": "docs-br",
+  "version": "0.1.0",
+  "description": "Valida e formata CPF e CNPJ (inclusive alfanumérico), sem dependências",
+  "type": "module",
+  "exports": { ".": { "types": "./src/index.d.ts", "default": "./src/index.js" } },
+  "files": ["src"],
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "keywords": ["cpf", "cnpj", "cnpj-alfanumerico", "brasil", "validação"]
+}
