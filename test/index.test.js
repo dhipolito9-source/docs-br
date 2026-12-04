@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { isCPF, isCNPJ, formatCPF, formatCNPJ } from '../src/index.js';
+import { isCPF, isCNPJ, formatCPF, formatCNPJ, identify } from '../src/index.js';
 
 test('CPF', () => {
   assert.ok(isCPF('529.982.247-25'));
@@ -18,4 +18,16 @@ test('CNPJ numérico e alfanumérico', () => {
   assert.ok(!isCNPJ('12.ABC.345/01DE-36'));
   assert.ok(!isCNPJ('00.000.000/0000-00'));
   assert.equal(formatCNPJ('12ABC34501DE35'), '12.ABC.345/01DE-35');
+});
+
+test('identify', () => {
+  assert.equal(identify('529.982.247-25'), 'cpf');
+  assert.equal(identify('12.ABC.345/01DE-35'), 'cnpj');
+  assert.equal(identify('abc'), null);
+});
+
+test('entradas vazias ou ausentes são inválidas', () => {
+  for (const value of ['', '   ', null, undefined, {}]) {
+    assert.equal(identify(value), null);
+  }
 });

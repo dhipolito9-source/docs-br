@@ -33,3 +33,10 @@ export function formatCNPJ(value) {
   if (!isCNPJ(value)) throw new TypeError('CNPJ inválido');
   return clean(value).replace(/^(.{2})(.{3})(.{3})(.{4})(.{2})$/, '$1.$2.$3/$4-$5');
 }
+
+// Diz qual documento é válido, ou null se nenhum for.
+export function identify(value) {
+  if (isCPF(value)) return 'cpf';
+  if (isCNPJ(value)) return 'cnpj';
+  return null;
+}

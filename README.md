@@ -17,11 +17,12 @@ npm install github:dhipolito9-source/docs-br
 O pacote usa módulos ES (`import`).
 
 ```js
-import { isCPF, isCNPJ, formatCNPJ } from 'docs-br';
+import { isCPF, isCNPJ, formatCNPJ, identify } from 'docs-br';
 
 isCPF('529.982.247-25');      // true
 isCNPJ('12.ABC.345/01DE-35'); // true
 formatCNPJ('12ABC34501DE35'); // '12.ABC.345/01DE-35'
+identify('529.982.247-25');   // 'cpf'
 ```
 
 `isCPF` e `isCNPJ` retornam `true` ou `false`. `formatCPF` e `formatCNPJ` lançam `TypeError` se o documento for inválido. Pontos, hífens, barras e espaços são ignorados na entrada.
@@ -30,7 +31,7 @@ A validação confere o formato e os dígitos verificadores. Ela não consulta a
 
 ## Contribuindo
 
-Abra uma issue antes de mudanças grandes. Rode `npm test` antes de enviar um PR.
+Veja o [guia de contribuição](CONTRIBUTING.md).
 
 ## Licença
 
